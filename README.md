@@ -166,6 +166,26 @@ Based on the 150-record sample dataset:
 **Institution:** K.R. Mangalam University  
 **Academic Year:** 2026–2027
 
+## 📊 Data Visualisation
+
+### 1. Room Occupancy Analysis
+![Room Occupancy Analysis](graphs/room_occupancy.png)
+
+### 2. Complaint Categories Analysis
+![Complaints by Category](graphs/complaint_categories.png)
+
+### 3. Complaint Status Distribution
+![Complaint Status Distribution](graphs/complaint_status.png)
+
+### 4. Average Complaint Resolution Time
+![Average Resolution Time](graphs/resolution_time.png)
+
+### 5. Complaints by Hostel Block
+![Complaints by Hostel Block](graphs/complaints_by_block.png)
+
+### 6. Complaint Priority Distribution
+![Complaint Priority Distribution](graphs/complaint_priority.png)
+
 ### 👥 Project Contributors
 
 - Kriti Raghav
