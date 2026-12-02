@@ -1,0 +1,151 @@
+record_id,student_id,student_name,course,year_of_study,room_id,room_type,room_capacity,occupied_beds,available_beds,allocation_status,complaint_category,complaint_description,priority,date_reported,complaint_status,assigned_to,date_resolved
+HR001,STU001,Student 001,B.Tech,1,A-123,Double,2,2,0,Active,Food,Food quality or dining service complaint,Medium,2026-10-24,Open,Housekeeping,
+HR002,STU002,Student 002,B.Tech,3,A-105,Double,2,1,1,Active,Food,Food quality or dining service complaint,High,2026-10-01,Resolved,Warden Office,2026-10-02
+HR003,STU003,Student 003,BCA,3,A-124,Double,2,1,1,Active,Security,Hostel entry or corridor security concern,Medium,2026-09-11,Resolved,Maintenance Team,2026-09-12
+HR004,STU004,Student 004,B.Tech,2,C-111,Triple,3,3,0,Active,Wi-Fi,Internet connection is slow or unavailable,Medium,2026-09-26,Resolved,Warden Office,2026-10-02
+HR005,STU005,Student 005,B.Com,1,A-133,Double,2,1,1,Active,Security,Hostel entry or corridor security concern,Medium,2026-08-27,On Hold,Housekeeping,
+HR006,STU006,Student 006,B.Sc,3,B-147,Double,2,2,0,Active,Furniture,"Study table, chair, or cupboard needs repair",High,2026-10-21,Resolved,Maintenance Team,2026-10-23
+HR007,STU007,Student 007,B.Com,2,A-131,Single,1,1,0,Active,Wi-Fi,Internet connection is slow or unavailable,Medium,2026-08-02,In Progress,Warden Office,
+HR008,STU008,Student 008,BBA,4,B-138,Double,2,1,1,Active,Food,Food quality or dining service complaint,Low,2026-08-11,Resolved,Maintenance Team,2026-08-15
+HR009,STU009,Student 009,B.Sc,2,C-119,Single,1,1,0,Active,Furniture,"Study table, chair, or cupboard needs repair",Medium,2026-08-09,Open,Maintenance Team,
+HR010,STU010,Student 010,B.Tech,3,A-140,Double,2,2,0,Active,Security,Hostel entry or corridor security concern,Medium,2026-10-25,Resolved,IT Support,2026-10-28
+HR011,STU011,Student 011,B.Sc,1,A-123,Double,2,2,0,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",Medium,2026-09-29,Resolved,Housekeeping,2026-10-01
+HR012,STU012,Student 012,B.Tech,2,B-134,Single,1,1,0,Active,Plumbing,Water tap or drainage needs attention,Low,2026-08-10,In Progress,IT Support,
+HR013,STU013,Student 013,BBA,4,A-123,Double,2,1,1,Active,Furniture,"Study table, chair, or cupboard needs repair",Medium,2026-08-25,Resolved,Mess Manager,2026-08-29
+HR014,STU014,Student 014,BCA,4,C-121,Triple,3,2,1,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",Medium,2026-09-23,Open,IT Support,
+HR015,STU015,Student 015,BBA,4,C-117,Double,2,1,1,Active,Security,Hostel entry or corridor security concern,Low,2026-09-02,Resolved,Mess Manager,2026-09-04
+HR016,STU016,Student 016,B.Com,1,C-141,Single,1,1,0,Active,Cleaning,Room or washroom cleaning request,Low,2026-09-11,Resolved,IT Support,2026-09-12
+HR017,STU017,Student 017,B.Tech,2,B-137,Double,2,1,1,Active,Food,Food quality or dining service complaint,Low,2026-09-21,In Progress,Warden Office,
+HR018,STU018,Student 018,B.Sc,1,C-101,Double,2,2,0,Active,Plumbing,Water tap or drainage needs attention,Medium,2026-10-25,Resolved,Mess Manager,2026-10-27
+HR019,STU019,Student 019,B.Tech,3,C-102,Single,1,1,0,Active,Wi-Fi,Internet connection is slow or unavailable,High,2026-09-10,Open,Housekeeping,
+HR020,STU020,Student 020,BCA,3,C-101,Triple,3,3,0,Active,Wi-Fi,Internet connection is slow or unavailable,Medium,2026-10-23,Resolved,Maintenance Team,2026-10-26
+HR021,STU021,Student 021,B.Sc,2,C-130,Double,2,2,0,Active,Wi-Fi,Internet connection is slow or unavailable,Medium,2026-08-22,In Progress,Housekeeping,
+HR022,STU022,Student 022,B.Tech,4,A-130,Double,2,1,1,Active,Electrical,"Light, fan, or power socket needs repair",Low,2026-10-24,Open,Mess Manager,
+HR023,STU023,Student 023,B.Tech,2,C-131,Single,1,1,0,Active,Furniture,"Study table, chair, or cupboard needs repair",Medium,2026-10-02,In Progress,IT Support,
+HR024,STU024,Student 024,B.Com,4,C-133,Triple,3,2,1,Active,Electrical,"Light, fan, or power socket needs repair",High,2026-08-10,Open,Warden Office,
+HR025,STU025,Student 025,BBA,1,B-103,Double,2,1,1,Active,Food,Food quality or dining service complaint,Medium,2026-10-07,Resolved,Maintenance Team,2026-10-10
+HR026,STU026,Student 026,B.Tech,3,C-150,Double,2,1,1,Active,Plumbing,Water tap or drainage needs attention,High,2026-10-26,Resolved,Mess Manager,2026-11-02
+HR027,STU027,Student 027,BBA,2,C-129,Triple,3,1,2,Active,Plumbing,Water tap or drainage needs attention,High,2026-08-09,In Progress,Housekeeping,
+HR028,STU028,Student 028,BBA,4,C-146,Double,2,2,0,Active,Food,Food quality or dining service complaint,Medium,2026-11-05,In Progress,Maintenance Team,
+HR029,STU029,Student 029,BCA,3,C-103,Single,1,1,0,Active,Wi-Fi,Internet connection is slow or unavailable,Medium,2026-09-27,Resolved,Mess Manager,2026-09-29
+HR030,STU030,Student 030,BCA,1,C-132,Triple,3,1,2,Active,Security,Hostel entry or corridor security concern,High,2026-09-21,Resolved,Mess Manager,2026-09-23
+HR031,STU031,Student 031,B.Com,1,C-120,Triple,3,2,1,Active,Electrical,"Light, fan, or power socket needs repair",Medium,2026-09-09,In Progress,IT Support,
+HR032,STU032,Student 032,B.Tech,1,B-120,Double,2,1,1,Active,Plumbing,Water tap or drainage needs attention,Low,2026-10-03,Open,Warden Office,
+HR033,STU033,Student 033,BBA,1,A-119,Double,2,2,0,Active,Electrical,"Light, fan, or power socket needs repair",Medium,2026-08-11,Resolved,IT Support,2026-08-13
+HR034,STU034,Student 034,BCA,4,A-109,Double,2,2,0,Active,Furniture,"Study table, chair, or cupboard needs repair",Low,2026-09-21,In Progress,Maintenance Team,
+HR035,STU035,Student 035,B.Com,2,B-113,Triple,3,1,2,Active,Security,Hostel entry or corridor security concern,High,2026-08-28,In Progress,IT Support,
+HR036,STU036,Student 036,B.Sc,1,B-110,Double,2,1,1,Active,Wi-Fi,Internet connection is slow or unavailable,Low,2026-10-07,Open,Mess Manager,
+HR037,STU037,Student 037,BCA,2,C-122,Double,2,2,0,Active,Food,Food quality or dining service complaint,Medium,2026-10-17,Resolved,IT Support,2026-10-18
+HR038,STU038,Student 038,B.Sc,1,A-143,Double,2,1,1,Active,Cleaning,Room or washroom cleaning request,Low,2026-10-04,Resolved,Warden Office,2026-10-11
+HR039,STU039,Student 039,B.Sc,1,A-129,Double,2,1,1,Active,Cleaning,Room or washroom cleaning request,Medium,2026-10-21,Open,Maintenance Team,
+HR040,STU040,Student 040,B.Tech,1,C-146,Single,1,1,0,Active,Furniture,"Study table, chair, or cupboard needs repair",Medium,2026-08-29,Resolved,Housekeeping,2026-09-01
+HR041,STU041,Student 041,B.Com,2,C-132,Triple,3,3,0,Active,Cleaning,Room or washroom cleaning request,Low,2026-09-06,Resolved,Maintenance Team,2026-09-11
+HR042,STU042,Student 042,B.Com,3,B-147,Triple,3,2,1,Active,Cleaning,Room or washroom cleaning request,Low,2026-09-19,In Progress,Housekeeping,
+HR043,STU043,Student 043,B.Sc,1,A-142,Triple,3,3,0,Active,Food,Food quality or dining service complaint,Medium,2026-09-16,Resolved,Mess Manager,2026-09-19
+HR044,STU044,Student 044,BCA,4,C-110,Triple,3,2,1,Active,Plumbing,Water tap or drainage needs attention,Low,2026-09-28,On Hold,Housekeeping,
+HR045,STU045,Student 045,B.Sc,4,A-108,Triple,3,2,1,Active,Electrical,"Light, fan, or power socket needs repair",High,2026-09-07,In Progress,Housekeeping,
+HR046,STU046,Student 046,B.Sc,2,C-148,Triple,3,2,1,Active,Food,Food quality or dining service complaint,Low,2026-08-04,Open,IT Support,
+HR047,STU047,Student 047,BBA,2,C-116,Double,2,2,0,Active,Electrical,"Light, fan, or power socket needs repair",Medium,2026-09-06,In Progress,Maintenance Team,
+HR048,STU048,Student 048,BCA,3,A-128,Single,1,1,0,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",Low,2026-10-12,Resolved,Housekeeping,2026-10-18
+HR049,STU049,Student 049,BBA,2,B-130,Double,2,2,0,Active,Food,Food quality or dining service complaint,Medium,2026-09-01,In Progress,Housekeeping,
+HR050,STU050,Student 050,B.Tech,2,B-129,Double,2,2,0,Active,Wi-Fi,Internet connection is slow or unavailable,High,2026-10-17,Resolved,Housekeeping,2026-10-18
+HR051,STU051,Student 051,B.Sc,4,A-135,Double,2,1,1,Active,Wi-Fi,Internet connection is slow or unavailable,High,2026-09-17,In Progress,Housekeeping,
+HR052,STU052,Student 052,BBA,1,B-137,Single,1,1,0,Active,Cleaning,Room or washroom cleaning request,Low,2026-08-09,Resolved,Mess Manager,2026-08-14
+HR053,STU053,Student 053,BCA,3,C-128,Single,1,1,0,Active,Food,Food quality or dining service complaint,Low,2026-09-06,Resolved,IT Support,2026-09-10
+HR054,STU054,Student 054,BCA,3,A-142,Single,1,1,0,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",High,2026-09-05,On Hold,IT Support,
+HR055,STU055,Student 055,BCA,3,A-146,Single,1,1,0,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",High,2026-11-03,In Progress,IT Support,
+HR056,STU056,Student 056,B.Sc,4,B-124,Triple,3,1,2,Active,Cleaning,Room or washroom cleaning request,Low,2026-10-01,Resolved,Mess Manager,2026-10-02
+HR057,STU057,Student 057,B.Com,3,A-148,Double,2,2,0,Active,Security,Hostel entry or corridor security concern,Low,2026-08-11,Resolved,Housekeeping,2026-08-12
+HR058,STU058,Student 058,B.Sc,4,B-129,Double,2,1,1,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",Low,2026-10-26,Open,IT Support,
+HR059,STU059,Student 059,B.Com,3,C-138,Triple,3,1,2,Active,Furniture,"Study table, chair, or cupboard needs repair",Low,2026-11-02,Open,Housekeeping,
+HR060,STU060,Student 060,B.Sc,4,C-133,Double,2,2,0,Active,Electrical,"Light, fan, or power socket needs repair",High,2026-10-09,On Hold,Maintenance Team,
+HR061,STU061,Student 061,B.Tech,3,B-126,Single,1,1,0,Active,Furniture,"Study table, chair, or cupboard needs repair",Medium,2026-10-12,Resolved,Maintenance Team,2026-10-17
+HR062,STU062,Student 062,BCA,2,B-148,Double,2,1,1,Active,Electrical,"Light, fan, or power socket needs repair",Medium,2026-08-10,Resolved,Mess Manager,2026-08-14
+HR063,STU063,Student 063,BBA,2,C-136,Triple,3,1,2,Active,Security,Hostel entry or corridor security concern,Medium,2026-09-09,Resolved,Mess Manager,2026-09-12
+HR064,STU064,Student 064,BBA,2,C-111,Single,1,1,0,Active,Security,Hostel entry or corridor security concern,Medium,2026-08-06,Resolved,Maintenance Team,2026-08-13
+HR065,STU065,Student 065,B.Sc,2,A-143,Double,2,1,1,Active,Cleaning,Room or washroom cleaning request,High,2026-10-16,Resolved,Warden Office,2026-10-17
+HR066,STU066,Student 066,B.Com,4,A-142,Single,1,1,0,Active,Wi-Fi,Internet connection is slow or unavailable,Medium,2026-08-06,Resolved,Housekeeping,2026-08-11
+HR067,STU067,Student 067,B.Sc,1,C-111,Triple,3,2,1,Active,Furniture,"Study table, chair, or cupboard needs repair",Medium,2026-09-09,Open,IT Support,
+HR068,STU068,Student 068,B.Com,4,A-126,Triple,3,1,2,Active,Plumbing,Water tap or drainage needs attention,Medium,2026-09-10,Open,Warden Office,
+HR069,STU069,Student 069,B.Tech,1,C-138,Double,2,2,0,Active,Wi-Fi,Internet connection is slow or unavailable,High,2026-08-19,On Hold,Housekeeping,
+HR070,STU070,Student 070,BBA,1,B-149,Double,2,2,0,Active,Electrical,"Light, fan, or power socket needs repair",Medium,2026-08-01,Open,Warden Office,
+HR071,STU071,Student 071,BBA,2,A-108,Single,1,1,0,Active,Wi-Fi,Internet connection is slow or unavailable,Medium,2026-09-18,Open,Maintenance Team,
+HR072,STU072,Student 072,B.Com,4,B-103,Double,2,2,0,Active,Security,Hostel entry or corridor security concern,High,2026-09-29,Resolved,Mess Manager,2026-10-05
+HR073,STU073,Student 073,B.Sc,4,A-116,Triple,3,3,0,Active,Electrical,"Light, fan, or power socket needs repair",Medium,2026-10-12,Resolved,IT Support,2026-10-18
+HR074,STU074,Student 074,BBA,2,B-150,Triple,3,2,1,Active,Cleaning,Room or washroom cleaning request,Low,2026-10-16,In Progress,Warden Office,
+HR075,STU075,Student 075,BCA,3,C-122,Double,2,2,0,Active,Security,Hostel entry or corridor security concern,Low,2026-10-19,Resolved,Mess Manager,2026-10-22
+HR076,STU076,Student 076,B.Com,2,A-117,Double,2,2,0,Active,Security,Hostel entry or corridor security concern,Medium,2026-08-12,Open,Maintenance Team,
+HR077,STU077,Student 077,B.Sc,4,A-120,Triple,3,3,0,Active,Electrical,"Light, fan, or power socket needs repair",Low,2026-09-09,Resolved,Maintenance Team,2026-09-10
+HR078,STU078,Student 078,B.Com,1,A-138,Double,2,1,1,Active,Electrical,"Light, fan, or power socket needs repair",Low,2026-09-28,Resolved,Maintenance Team,2026-10-05
+HR079,STU079,Student 079,B.Com,1,A-104,Double,2,1,1,Active,Food,Food quality or dining service complaint,Medium,2026-08-05,In Progress,Maintenance Team,
+HR080,STU080,Student 080,BCA,1,B-128,Single,1,1,0,Active,Electrical,"Light, fan, or power socket needs repair",Medium,2026-09-08,Resolved,Housekeeping,2026-09-14
+HR081,STU081,Student 081,B.Tech,1,A-113,Triple,3,1,2,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",Low,2026-09-07,Resolved,Housekeeping,2026-09-08
+HR082,STU082,Student 082,BCA,1,A-115,Triple,3,2,1,Active,Electrical,"Light, fan, or power socket needs repair",Low,2026-08-18,Resolved,Warden Office,2026-08-19
+HR083,STU083,Student 083,B.Com,2,C-146,Single,1,1,0,Active,Cleaning,Room or washroom cleaning request,High,2026-08-06,Resolved,Warden Office,2026-08-12
+HR084,STU084,Student 084,BCA,1,B-114,Double,2,1,1,Active,Security,Hostel entry or corridor security concern,High,2026-08-14,Resolved,Mess Manager,2026-08-15
+HR085,STU085,Student 085,B.Tech,3,B-126,Double,2,2,0,Active,Security,Hostel entry or corridor security concern,High,2026-11-04,Resolved,Mess Manager,2026-11-06
+HR086,STU086,Student 086,B.Com,3,C-146,Triple,3,1,2,Active,Wi-Fi,Internet connection is slow or unavailable,Medium,2026-09-01,Open,IT Support,
+HR087,STU087,Student 087,B.Com,4,C-112,Double,2,1,1,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",High,2026-10-05,In Progress,Maintenance Team,
+HR088,STU088,Student 088,BBA,2,B-132,Double,2,2,0,Active,Furniture,"Study table, chair, or cupboard needs repair",Medium,2026-09-11,Resolved,Mess Manager,2026-09-18
+HR089,STU089,Student 089,B.Tech,1,B-123,Double,2,1,1,Active,Food,Food quality or dining service complaint,Low,2026-08-06,Resolved,Maintenance Team,2026-08-12
+HR090,STU090,Student 090,BCA,4,B-115,Triple,3,2,1,Active,Electrical,"Light, fan, or power socket needs repair",Medium,2026-10-04,In Progress,Maintenance Team,
+HR091,STU091,Student 091,B.Tech,2,A-145,Double,2,2,0,Active,Wi-Fi,Internet connection is slow or unavailable,Medium,2026-09-28,Resolved,Warden Office,2026-10-05
+HR092,STU092,Student 092,BCA,1,B-141,Single,1,1,0,Active,Food,Food quality or dining service complaint,Medium,2026-10-18,In Progress,Mess Manager,
+HR093,STU093,Student 093,BBA,3,C-124,Double,2,1,1,Active,Electrical,"Light, fan, or power socket needs repair",Medium,2026-10-14,Open,Mess Manager,
+HR094,STU094,Student 094,B.Sc,3,B-136,Triple,3,1,2,Active,Plumbing,Water tap or drainage needs attention,High,2026-10-17,Open,Maintenance Team,
+HR095,STU095,Student 095,B.Tech,1,C-123,Double,2,1,1,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",Medium,2026-09-29,Open,Maintenance Team,
+HR096,STU096,Student 096,BBA,2,C-114,Triple,3,2,1,Active,Electrical,"Light, fan, or power socket needs repair",Low,2026-08-05,Open,Housekeeping,
+HR097,STU097,Student 097,B.Sc,2,A-144,Triple,3,1,2,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",High,2026-10-27,In Progress,Mess Manager,
+HR098,STU098,Student 098,B.Com,2,A-132,Triple,3,1,2,Active,Furniture,"Study table, chair, or cupboard needs repair",High,2026-09-22,Resolved,IT Support,2026-09-29
+HR099,STU099,Student 099,B.Sc,3,B-117,Double,2,2,0,Active,Cleaning,Room or washroom cleaning request,High,2026-09-13,Resolved,Maintenance Team,2026-09-20
+HR100,STU100,Student 100,B.Tech,3,C-132,Single,1,1,0,Active,Cleaning,Room or washroom cleaning request,High,2026-08-24,Resolved,Housekeeping,2026-08-30
+HR101,STU101,Student 101,B.Tech,1,C-117,Double,2,2,0,Active,Security,Hostel entry or corridor security concern,Medium,2026-08-13,Resolved,IT Support,2026-08-16
+HR102,STU102,Student 102,B.Sc,4,C-130,Single,1,1,0,Active,Electrical,"Light, fan, or power socket needs repair",High,2026-11-08,Resolved,Mess Manager,2026-11-11
+HR103,STU103,Student 103,BBA,1,B-109,Double,2,2,0,Active,Security,Hostel entry or corridor security concern,Medium,2026-08-02,Resolved,Warden Office,2026-08-03
+HR104,STU104,Student 104,BCA,2,B-136,Triple,3,3,0,Active,Plumbing,Water tap or drainage needs attention,Low,2026-09-09,In Progress,Housekeeping,
+HR105,STU105,Student 105,BCA,4,C-144,Double,2,1,1,Active,Security,Hostel entry or corridor security concern,Medium,2026-08-13,On Hold,Warden Office,
+HR106,STU106,Student 106,BCA,2,C-123,Single,1,1,0,Active,Plumbing,Water tap or drainage needs attention,Low,2026-08-08,On Hold,Maintenance Team,
+HR107,STU107,Student 107,B.Sc,4,B-137,Triple,3,3,0,Active,Food,Food quality or dining service complaint,Low,2026-08-19,Resolved,Housekeeping,2026-08-23
+HR108,STU108,Student 108,B.Tech,2,B-142,Double,2,1,1,Active,Food,Food quality or dining service complaint,Medium,2026-10-30,Resolved,Housekeeping,2026-10-31
+HR109,STU109,Student 109,BBA,2,A-129,Double,2,2,0,Active,Security,Hostel entry or corridor security concern,Low,2026-08-07,Resolved,Warden Office,2026-08-13
+HR110,STU110,Student 110,B.Sc,4,C-125,Double,2,2,0,Active,Plumbing,Water tap or drainage needs attention,Low,2026-08-23,Open,Housekeeping,
+HR111,STU111,Student 111,B.Tech,4,A-104,Single,1,1,0,Active,Furniture,"Study table, chair, or cupboard needs repair",High,2026-08-29,Resolved,Maintenance Team,2026-09-04
+HR112,STU112,Student 112,B.Sc,4,B-134,Double,2,1,1,Active,Plumbing,Water tap or drainage needs attention,Medium,2026-11-07,Resolved,IT Support,2026-11-11
+HR113,STU113,Student 113,B.Tech,2,A-107,Single,1,1,0,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",Medium,2026-08-13,In Progress,Maintenance Team,
+HR114,STU114,Student 114,B.Com,4,B-146,Triple,3,2,1,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",Medium,2026-08-14,Open,IT Support,
+HR115,STU115,Student 115,B.Com,2,C-148,Double,2,1,1,Active,Electrical,"Light, fan, or power socket needs repair",Medium,2026-08-23,In Progress,Mess Manager,
+HR116,STU116,Student 116,B.Sc,2,A-102,Single,1,1,0,Active,Cleaning,Room or washroom cleaning request,Medium,2026-08-19,On Hold,IT Support,
+HR117,STU117,Student 117,B.Tech,4,B-101,Double,2,2,0,Active,Food,Food quality or dining service complaint,High,2026-09-12,Resolved,Warden Office,2026-09-19
+HR118,STU118,Student 118,B.Com,2,B-108,Single,1,1,0,Active,Electrical,"Light, fan, or power socket needs repair",Low,2026-08-09,In Progress,Mess Manager,
+HR119,STU119,Student 119,B.Tech,4,A-139,Double,2,1,1,Active,Food,Food quality or dining service complaint,Low,2026-10-07,Resolved,IT Support,2026-10-12
+HR120,STU120,Student 120,BCA,4,C-121,Double,2,1,1,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",Medium,2026-10-07,Open,Warden Office,
+HR121,STU121,Student 121,B.Com,4,B-140,Single,1,1,0,Active,Cleaning,Room or washroom cleaning request,Medium,2026-10-12,In Progress,Mess Manager,
+HR122,STU122,Student 122,BCA,3,B-104,Single,1,1,0,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",Low,2026-09-09,Resolved,Warden Office,2026-09-16
+HR123,STU123,Student 123,B.Tech,1,A-135,Double,2,2,0,Active,Security,Hostel entry or corridor security concern,Low,2026-10-07,Resolved,Warden Office,2026-10-12
+HR124,STU124,Student 124,BCA,2,B-140,Triple,3,2,1,Active,Electrical,"Light, fan, or power socket needs repair",Low,2026-11-02,Resolved,Mess Manager,2026-11-06
+HR125,STU125,Student 125,B.Tech,2,A-125,Double,2,2,0,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",Medium,2026-09-29,Open,Mess Manager,
+HR126,STU126,Student 126,B.Sc,2,A-140,Double,2,2,0,Active,Electrical,"Light, fan, or power socket needs repair",Medium,2026-09-06,Resolved,Housekeeping,2026-09-07
+HR127,STU127,Student 127,B.Sc,2,C-110,Triple,3,1,2,Active,Plumbing,Water tap or drainage needs attention,Medium,2026-10-21,Open,Warden Office,
+HR128,STU128,Student 128,BCA,4,A-140,Double,2,2,0,Active,Plumbing,Water tap or drainage needs attention,Low,2026-08-04,In Progress,Housekeeping,
+HR129,STU129,Student 129,B.Com,3,B-150,Double,2,1,1,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",Low,2026-09-03,Open,Warden Office,
+HR130,STU130,Student 130,B.Com,3,C-131,Triple,3,3,0,Active,Plumbing,Water tap or drainage needs attention,Low,2026-08-20,Resolved,Housekeeping,2026-08-24
+HR131,STU131,Student 131,B.Sc,1,C-117,Single,1,1,0,Active,Food,Food quality or dining service complaint,High,2026-11-08,In Progress,Maintenance Team,
+HR132,STU132,Student 132,B.Com,1,B-142,Single,1,1,0,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",Low,2026-10-27,Resolved,Mess Manager,2026-10-28
+HR133,STU133,Student 133,B.Tech,3,C-113,Double,2,2,0,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",Medium,2026-10-04,Resolved,IT Support,2026-10-10
+HR134,STU134,Student 134,B.Com,3,B-115,Double,2,1,1,Active,Security,Hostel entry or corridor security concern,Low,2026-10-02,Open,Maintenance Team,
+HR135,STU135,Student 135,B.Tech,4,B-109,Triple,3,3,0,Active,Electrical,"Light, fan, or power socket needs repair",Medium,2026-09-06,Resolved,Mess Manager,2026-09-10
+HR136,STU136,Student 136,BCA,1,B-110,Triple,3,3,0,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",Medium,2026-08-08,Open,IT Support,
+HR137,STU137,Student 137,B.Sc,4,C-117,Double,2,2,0,Active,Plumbing,Water tap or drainage needs attention,Low,2026-08-26,Resolved,Housekeeping,2026-08-30
+HR138,STU138,Student 138,B.Sc,3,C-139,Double,2,2,0,Active,Furniture,"Study table, chair, or cupboard needs repair",Medium,2026-09-23,Open,Mess Manager,
+HR139,STU139,Student 139,BCA,3,A-125,Triple,3,3,0,Active,Food,Food quality or dining service complaint,Low,2026-10-18,In Progress,Housekeeping,
+HR140,STU140,Student 140,B.Sc,1,C-114,Double,2,1,1,Active,Wi-Fi,Internet connection is slow or unavailable,Low,2026-10-13,Resolved,IT Support,2026-10-18
+HR141,STU141,Student 141,B.Com,3,A-134,Double,2,1,1,Active,Furniture,"Study table, chair, or cupboard needs repair",Low,2026-09-17,Open,Warden Office,
+HR142,STU142,Student 142,B.Tech,4,B-146,Single,1,1,0,Active,Electrical,"Light, fan, or power socket needs repair",Low,2026-11-02,Open,IT Support,
+HR143,STU143,Student 143,BCA,2,C-132,Triple,3,3,0,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",Low,2026-10-08,Resolved,Mess Manager,2026-10-09
+HR144,STU144,Student 144,B.Sc,4,A-115,Triple,3,3,0,Active,Wi-Fi,Internet connection is slow or unavailable,Medium,2026-10-25,In Progress,Warden Office,
+HR145,STU145,Student 145,B.Sc,4,B-136,Single,1,1,0,Active,Room Maintenance,"Wall, window, or ceiling maintenance request",High,2026-08-07,Resolved,IT Support,2026-08-11
+HR146,STU146,Student 146,BCA,4,B-149,Double,2,2,0,Active,Security,Hostel entry or corridor security concern,Medium,2026-09-11,Resolved,Mess Manager,2026-09-14
+HR147,STU147,Student 147,B.Tech,2,B-149,Double,2,2,0,Active,Food,Food quality or dining service complaint,Medium,2026-08-18,Resolved,IT Support,2026-08-25
+HR148,STU148,Student 148,BCA,3,C-125,Triple,3,1,2,Active,Wi-Fi,Internet connection is slow or unavailable,Low,2026-08-30,Open,Mess Manager,
+HR149,STU149,Student 149,BCA,3,B-105,Single,1,1,0,Active,Cleaning,Room or washroom cleaning request,Low,2026-08-06,Resolved,Warden Office,2026-08-08
+HR150,STU150,Student 150,B.Sc,4,C-119,Double,2,2,0,Active,Cleaning,Room or washroom cleaning request,High,2026-08-18,Resolved,Housekeeping,2026-08-20
